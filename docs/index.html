@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>KeyBridge | Mac と Windows の JIS キーボードを、どちらの OS でも</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KeyBridge は、Mac と Windows の JIS キーボードを、どちらの OS でもいつもの操作で使えるようにするアプリです。7日間無料で試せます。">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">KeyBridge</a>
+<nav aria-label="ページ内の案内"><a href="./#demo">変換を試す</a><a href="./#features">できること</a><a href="./#price">料金</a><a href="./#faq">よくある質問</a></nav>
+<a class="btn small" href="./#download">ダウンロード</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>そのキーボードのまま、<br>どちらの OS でも。</h1>
+<p>KeyBridge は、Mac と Windows の JIS キーボードを、どちらの OS でもいつもの操作で使えるようにするアプリです。スイッチを ON にすると、キーの違いを自動で変換します。</p>
+<div class="cta"><a class="btn" href="#download">無料で試す</a><a class="btn line" href="#demo">変換の例を見る</a></div>
+<p class="note">7日間、すべての機能を無料で使えます。その後はリリース価格の月額200円（税込）から。</p>
+<img class="shot" src="img/app-home.webp" width="2360" height="1146" alt="KeyBridge のホーム画面。スイッチが ON で、Mac キーボードの ⌘+C を Ctrl+C に変換している。右側に接続中のキーボードが並ぶ。">
+</div></section>
+
+<section id="demo" class="demo"><div class="wrap">
+<h2>いつものキーを押すだけ</h2>
+<p class="sub">使うキーボードと操作を選ぶと、KeyBridge が何に変換するかが分かります。</p>
+<div class="seg" role="group" aria-label="使うキーボード"><button type="button" data-set="mac" aria-pressed="true">Mac キーボードを Windows で</button><button type="button" data-set="win" aria-pressed="false">Windows キーボードを Mac で</button></div>
+<div class="chips" id="chips" role="group" aria-label="操作"></div>
+<div class="board">
+<div class="kbw"><div class="kb" id="kb" aria-hidden="true"></div></div>
+<div class="out" id="out" aria-live="polite"><p>⌘+C を押すと、Windows には Ctrl+C が届きます。</p></div>
+</div>
+</div></section>
+
+<section id="features"><div class="wrap">
+<div class="feat">
+<div><h2>つないだキーボードを自動で見分ける</h2>
+<p>Bluetooth や USB でつないだキーボードが Mac 用か Windows 用かを判定し、必要なものだけを変換します。2台を同時に使っても、それぞれに合った設定が働きます。</p>
+<p>判定が違うときは、キーボードごとに Mac、Windows、オフを選び直せます。</p></div>
+<img src="img/keyboards.webp" width="988" height="904" loading="lazy" alt="接続中のキーボードの一覧。Magic Keyboard は Mac、USB Keyboard と内蔵キーボードは Windows と判定されている。">
+</div>
+<div class="wide">
+<h2>合わない変換だけ、オフにできる</h2>
+<p>コピーやアプリの切り替え、スクリーンショット、行頭への移動など、変換の内容は一覧で確認できます。1つずつ切り替えられ、変更はすぐに反映されます。</p>
+<picture><source media="(max-width:600px)" srcset="img/rules-narrow.webp" width="1124" height="660"><img src="img/rules.webp" width="2248" height="660" loading="lazy" alt="変換ルールの画面。英数とかなの切り替え、⌘ を Ctrl として使う、⌘Tab、⌘Q の4つのルールがオンになっている。"></picture>
+</div>
+<div class="feat rev">
+<div><h2>リモート操作でも、日本語入力を切り替えられる</h2>
+<p>リモートデスクトップや画面共有では、英数・かな・半角/全角キーが相手に届かないことがあります。操作する側とされる側の両方で KeyBridge を ON にすると、切り替えの操作を相手に伝えます。</p>
+<p>Windows App や RustDesk などで使えます。接続アプリ側の設定は、アプリの中で案内します。</p></div>
+<div class="link" aria-hidden="true"><div class="pc"><span class="cap">半角/全角</span><b>手元の Windows</b></div><i></i><div class="pc"><span class="cap on">英数 ⇄ かな</span><b>離れた Mac</b></div></div>
+</div>
+</div></section>
+
+<section class="priv"><div class="wrap">
+<h2>入力した内容は、パソコンの外に出ません</h2>
+<p>キーの変換は、すべてお使いのパソコンの中で行います。入力した文字を記録したり、送信したりしません。インターネットで送るのは、ライセンスの確認に必要な情報です。Mac 版は更新の確認も行います。</p>
+<a href="privacy/">プライバシーポリシーを読む</a>
+</div></section>
+
+<section id="price"><div class="wrap">
+<h2>料金</h2>
+<p class="sub">まず7日間、無料で全機能を試せます。無料体験にクレジットカードの登録は要りません。</p>
+<p>リリース価格は、発売から3か月間（2027年3月27日まで）の購入に適用します。その後に購入する場合は、月額300円、年額2,980円になります。期間中に始めた契約は、期間が終わっても同じ料金で更新します。</p>
+<div class="plans">
+<div><h3>月額プラン</h3><p class="off">リリース価格 約33%引き</p><p class="yen"><s>300円</s> <b>200円</b> / 月</p><p class="was">300円は、2027年3月28日からの価格</p><p>1か月ごとに自動で更新します。</p></div>
+<div class="best"><h3>年額プラン</h3><p class="off">リリース価格 約33%引き</p><p class="yen"><s>2,980円</s> <b>1,980円</b> / 年</p><p class="was">2,980円は、2027年3月28日からの価格</p><p>月額プランを12か月続けるより420円安くなります。1年ごとに自動で更新します。</p></div>
+</div>
+<p>どちらのプランも税込で、使える機能は同じです。1つのライセンスキーで、Mac と Windows をあわせて5台まで使えます。解約はいつでもでき、支払い済みの期間の終わりまで使えます。</p>
+<p><a class="btn line" href="https://buy.polar.sh/polar_cl_FIEpvfo2G5nODcutPx62w6XGU0tIifskB5kKt20GOIs">ライセンスキーを購入</a></p>
+<p class="note">購入の前に、無料体験で動作をお確かめください。返金の条件は<a href="tokushoho/">特定商取引法に基づく表記</a>にあります。</p>
+</div></section>
+
+<section id="faq"><div class="wrap narrow">
+<h2>よくある質問</h2>
+<details><summary>対応しているパソコンは？</summary><p>Windows 10 バージョン 1809 以降と、macOS 11.0 以降（Intel、Apple シリコン）です。</p></details>
+<details><summary>US 配列のキーボードでも使えますか？</summary><p>今は JIS 配列（日本語配列）のキーボードに対応しています。US 配列には、今後対応する予定です。</p></details>
+<details><summary>Mac で許可を求められるのはなぜですか？</summary><p>キーを変換するために「アクセシビリティ」の許可が必要です。「入力監視」は、接続テストでキーボードを見分けるために使います。どちらもアプリの案内から設定できます。</p></details>
+<details><summary>インターネットにつながっていなくても使えますか？</summary><p>最後にライセンスを確認してから7日間は使えます。7日を超えると、もう一度確認できるまで変換が止まります。</p></details>
+<details><summary>変換されない場面はありますか？</summary><p>管理者権限で動くアプリを前面に出しているときなど、OS の仕様で変換が働かない場合があります。無料体験の間に、普段使うアプリで試してください。</p></details>
+<details><summary>解約するには？</summary><p><a href="https://polar.sh/rinova-kk/portal">カスタマーポータル</a>で手続きできます。解約金はかかりません。</p></details>
+</div></section>
+
+<section id="download" class="dl"><div class="wrap">
+<h2>KeyBridge をダウンロード</h2>
+<div class="os">
+<div><h3>Mac 版</h3><p>macOS 11.0 以降。Intel と Apple シリコンの両方で動きます。</p><a class="btn" href="https://github.com/rinova-inc/keybridge-releases/releases/latest">Mac 版をダウンロード</a></div>
+<div><h3>Windows 版</h3><p>Windows 10 バージョン 1809 以降。Microsoft Store で配布します。</p><p class="soon">準備中です</p></div>
+</div>
+<p class="note">ダウンロードして使うと、<a href="terms/">利用規約</a>に同意したことになります。</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<nav aria-label="規約と表記"><ul><li><a href="terms/">利用規約</a></li><li><a href="privacy/">プライバシーポリシー</a></li><li><a href="tokushoho/">特定商取引法に基づく表記</a></li><li><a href="mailto:info@rinova-inc.jp">お問い合わせ: info@rinova-inc.jp</a></li></ul></nav>
+<p>提供: <a href="https://rinova-inc.jp/">株式会社Rinova</a></p>
+<p class="tm">Mac、macOS、Apple Pay は Apple Inc. の商標です。Windows、Microsoft Store は Microsoft グループの商標です。KeyBridge は両社の製品ではありません。</p>
+</div></footer>
+<script src="demo.js"></script>
+</body>
+</html>
